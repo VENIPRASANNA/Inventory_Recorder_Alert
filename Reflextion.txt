@@ -1,0 +1,3 @@
+This project automates inventory monitoring by reading product data from a CSV file and comparing current stock with reorder thresholds. 
+It classifies inventory levels, suggests reorder quantities, exports a report, and simulates email notifications.
+This reduces manual effort and helps maintain sufficient inventory levels. Future improvements could include database integration, a graphical user interface, and automated email delivery.

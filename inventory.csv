@@ -1,0 +1,11 @@
+SKU,Item Name,Current Quantity,Reorder Threshold
+SKU-1042,Cotton Fabric Roll,18,20
+SKU-2087,Packing Tape,240,100
+SKU-3311,Steel Bolts,42,50
+SKU-4456,Cardboard Boxes,9,25
+SKU-5501,Plastic Containers,15,30
+SKU-6789,Packaging Labels,120,150
+SKU-7812,Bubble Wrap,60,50
+SKU-8910,Wooden Pallets,5,20
+SKU-9102,Aluminium Sheets,35,40
+SKU-9999,Safety Gloves,200,100

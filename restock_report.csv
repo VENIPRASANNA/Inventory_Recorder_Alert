@@ -1,0 +1,11 @@
+SKU,Item Name,Current Quantity,Threshold,Status,Suggested Reorder
+SKU-1042,Cotton Fabric Roll,18,20,LOW,22
+SKU-2087,Packing Tape,240,100,IN STOCK,0
+SKU-3311,Steel Bolts,42,50,LOW,58
+SKU-4456,Cardboard Boxes,9,25,LOW,41
+SKU-5501,Plastic Containers,15,30,LOW,45
+SKU-6789,Packaging Labels,120,150,LOW,180
+SKU-7812,Bubble Wrap,60,50,IN STOCK,0
+SKU-8910,Wooden Pallets,5,20,LOW,35
+SKU-9102,Aluminium Sheets,35,40,LOW,45
+SKU-9999,Safety Gloves,200,100,IN STOCK,0
